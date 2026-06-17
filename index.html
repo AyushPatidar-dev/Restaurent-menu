@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant menu</title>
+    <style>
+        * {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+        }
+
+        body {
+            padding: 30px;
+            border: 2px solid black;
+            margin: 0 auto;
+            max-width: 700px;
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            font-size: 18px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .menu-grid p {
+            text-align: center;
+        }
+
+        .menu-items {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px;
+            border-bottom: 1px solid gray;
+            gap: 10px;
+
+        }
+
+        .special {
+            background: #fff8e1;
+            padding: 10px;
+            border-left: 4px solid orange;
+
+        }
+
+        footer {
+            font-size: 20px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        @media(max-width:900px) {
+            body {
+                font-size: 18px;
+            }
+
+            .menu-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+        }
+
+        @media (max-width:600px) {
+            body {
+                font-size: 14px;
+                padding: 15px;
+                border: none;
+            }
+
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Malwa Zaika</h1>
+        <h1>Timing: 8am - 10pm</h1>
+    </header>
+    <main class="menu-grid">
+        <p>Authentic Indori flavours Since 2010</p>
+        <h2>Starters</h2>
+
+        <div class="menu-items"><span>Poha</span><span>₹30</span></div>
+        <div class="menu-items"><span>Jalebi </span><span>₹30</span></div>
+        <div class="menu-items"> <span>Kachori </span><span>₹30</span></div>
+
+        <h2>Main Course</h2>
+        <div class="menu-items"><span>Paneer Masala </span><span>₹210</span></div>
+        <div class="menu-items"><span>Palak Paneer </span><span>₹230</span></div>
+        <div class="menu-items"> <span>Bhindi Masala </span><span>₹240</span></div>
+
+        <h2>Drinks</h2>
+        <div class="menu-items">
+            <span>Orange juice </span><span>₹50</span>
+        </div>
+        <div class="menu-items"> <span>Mango juice </span><span>₹30</span></div>
+        <div class="menu-items"><span>Apple juice </span><span>₹40</span></div>
+        <div class="menu-items"> <span>Pineapple juice </span><span>₹30</span></div>
+        <div class="menu-items"><span>Nimbu pani </span><span>₹20</span></div>
+        <div class="menu-items"> <span>Sprite </span><span>₹40</span>
+        </div>
+        <div class="special">
+            <h2>Today's special</h2><span></span>
+            <p>Dal Baati Churma - 120RS</p>
+        </div>
+        <hr>
+
+    </main>
+    <footer>
+        <p>Address: Vijay Nagar, Indore</p>
+    </footer>
+
+</body>
+
+</html>
